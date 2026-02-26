@@ -1651,6 +1651,11 @@ function Library:MakeWindow(opts)
         function FakeTab:AddSlider(opts)
             RealTab:AddButton("[Chưa có Slider] " .. tostring(opts.Name), function() end)
         end
+        function FakeTab:AddTextBox(opts)
+            RealTab:AddButton("[Chưa có TextBox] " .. tostring(opts.Name), function() 
+                warn("Bạn cần bổ sung code TextBox vào thư viện Bostur UI!")
+            end)
+        end
         
         function FakeTab:AddParagraph(opts)
             RealTab:AddSection(tostring(opts.Title))
@@ -1695,7 +1700,7 @@ local Player      = Window:MakeTab({Title = "PVP", Icon = "user"})
 --[[
 local ScreenGui = Instance.new("ScreenGui")
 local ImageButton = Instance.new("ImageButton")
-local UICorner = Instance.new("UICorner")
+local  = Instance.new("UICorner")
 local UIStroke = Instance.new("UIStroke")
 ScreenGui.Name = "ImageButton"
 ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
@@ -1717,12 +1722,12 @@ ImageButton.MouseButton1Click:Connect(function()
         end
     end)
 end)
-]]
 UICorner.CornerRadius = UDim.new(1, 0)
 UICorner.Parent = ImageButton
 UIStroke.Color = Color3.fromRGB(139, 0, 0)
 UIStroke.Thickness = 1.5
 UIStroke.Parent = ImageButton
+]]
 Discord:AddDiscordInvite({
     Name = "Hiru Hub",
     Description = "Join Our Discord For Update Notifications",
